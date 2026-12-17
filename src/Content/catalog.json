@@ -1,0 +1,50 @@
+{
+  "brand": "Kanafar",
+  "products": [
+    {
+      "title": "SunDried Tomatoes Diced In Oil Chili (Jar) \u2013 Kanafar",
+      "url": "https://madebynaturelb.com/shop/kanafar-sdt-diced-in-oil-with-chili-270g-jar-kanafar/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2025/10/SunDried-Tomatoes-Diced-In-Oil-Chili-Jar-Kanafar-scaled.jpg",
+      "price": "6.50",
+      "file": "kanafar-sdt-diced-in-oil-with-chili-270g-jar-kanafar.jpg"
+    },
+    {
+      "title": "SunDried Tomatoes Diced In Oil Capers (Jar) \u2013 Kanafar",
+      "url": "https://madebynaturelb.com/shop/kanafar-sdt-diced-in-oil-with-olicescapers-270g-jar-kanafar/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2025/10/Tapenade-Capers-Jar-Kanafar-1-scaled.png",
+      "price": "6.50",
+      "file": "kanafar-sdt-diced-in-oil-with-olicescapers-270g-jar-kanafar.png"
+    },
+    {
+      "title": "SunDried Tomatoes Diced In Oil (Jar) \u2013 Kanafar",
+      "url": "https://madebynaturelb.com/shop/kanafar-sdt-diced-in-oil-original-270g-jar-kanafar/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2025/10/SunDried-Tomatoes-Diced-In-Oil-Jar-Kanafar-scaled.jpg",
+      "price": "6.50",
+      "file": "kanafar-sdt-diced-in-oil-original-270g-jar-kanafar.jpg"
+    },
+    {
+      "title": "Tapenade Capers (Jar) \u2013 Kanafar",
+      "url": "https://madebynaturelb.com/shop/kanafar-sdt-tapenade-with-olivescapers-185g-jar-kanafar/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2025/10/Tapenade-Capers-Jar-Kanafar-scaled.png",
+      "price": "6.50",
+      "file": "kanafar-sdt-tapenade-with-olivescapers-185g-jar-kanafar.png"
+    },
+    {
+      "title": "Tapenade Chili (Jar) \u2013 Kanafar",
+      "url": "https://madebynaturelb.com/shop/kanafar-sdt-tapenade-with-chili-185g-jar-kanafar/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2025/10/Tapenade-Chili-Jar-Kanafar-scaled.png",
+      "price": "6.50",
+      "file": "kanafar-sdt-tapenade-with-chili-185g-jar-kanafar.png"
+    },
+    {
+      "title": "Tapenade Original (Jar) \u2013 Kanafar",
+      "url": "https://madebynaturelb.com/shop/kanafar-sdt-tapenade-original-185g-jar-kanafar/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2025/10/Tapenade-Original-Jar-Kanafar-scaled.png",
+      "price": "6.50",
+      "file": "kanafar-sdt-tapenade-original-185g-jar-kanafar.png"
+    }
+  ],
+  "currency": "USD",
+  "checked": "2026-12-17",
+  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=kanafar"
+}
