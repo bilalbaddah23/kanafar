@@ -1,50 +1,122 @@
 {
   "brand": "Kanafar",
+  "contactMode": "marketplace",
+  "phone": "",
+  "displayPhone": "",
+  "instagram": "",
+  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=kanafar",
+  "category": "Tomato pantry",
+  "tagline": "Tomatoes with a twist",
+  "intro": "Discover sun-dried tomatoes with capers or chilli and tapenades to spoon over toasted bread.",
+  "about": "Kanafar makes sun-dried tomatoes in oil and tapenades, plain, with capers or with chilli. Every product is listed on Made by Nature, ready to order.",
+  "hours": "",
+  "hero": "/images/kanafar-sdt-diced-in-oil-with-chili-270g-jar-kanafar.jpg",
+  "story": "/images/kanafar-sdt-diced-in-oil-with-olicescapers-270g-jar-kanafar.png",
+  "galleryImages": [],
   "products": [
     {
-      "title": "SunDried Tomatoes Diced In Oil Chili (Jar) \u2013 Kanafar",
-      "url": "https://madebynaturelb.com/shop/kanafar-sdt-diced-in-oil-with-chili-270g-jar-kanafar/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2025/10/SunDried-Tomatoes-Diced-In-Oil-Chili-Jar-Kanafar-scaled.jpg",
-      "price": "6.50",
-      "file": "kanafar-sdt-diced-in-oil-with-chili-270g-jar-kanafar.jpg"
+      "id": "sundried-tomatoes-diced-in-oil-chili-jar",
+      "name": "SunDried Tomatoes Diced In Oil Chili (Jar)",
+      "collection": "Sun-dried tomatoes",
+      "audience": "Discover",
+      "family": "",
+      "description": "SunDried Tomatoes Diced In Oil Chili (Jar), from Kanafar. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 6.5,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/kanafar-sdt-diced-in-oil-with-chili-270g-jar-kanafar.jpg"
+      ],
+      "source": "https://madebynaturelb.com/shop/kanafar-sdt-diced-in-oil-with-chili-270g-jar-kanafar/"
     },
     {
-      "title": "SunDried Tomatoes Diced In Oil Capers (Jar) \u2013 Kanafar",
-      "url": "https://madebynaturelb.com/shop/kanafar-sdt-diced-in-oil-with-olicescapers-270g-jar-kanafar/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2025/10/Tapenade-Capers-Jar-Kanafar-1-scaled.png",
-      "price": "6.50",
-      "file": "kanafar-sdt-diced-in-oil-with-olicescapers-270g-jar-kanafar.png"
+      "id": "sundried-tomatoes-diced-in-oil-capers-jar",
+      "name": "SunDried Tomatoes Diced In Oil Capers (Jar)",
+      "collection": "Sun-dried tomatoes",
+      "audience": "Discover",
+      "family": "",
+      "description": "SunDried Tomatoes Diced In Oil Capers (Jar), from Kanafar. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 6.5,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/kanafar-sdt-diced-in-oil-with-olicescapers-270g-jar-kanafar.png"
+      ],
+      "source": "https://madebynaturelb.com/shop/kanafar-sdt-diced-in-oil-with-olicescapers-270g-jar-kanafar/"
     },
     {
-      "title": "SunDried Tomatoes Diced In Oil (Jar) \u2013 Kanafar",
-      "url": "https://madebynaturelb.com/shop/kanafar-sdt-diced-in-oil-original-270g-jar-kanafar/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2025/10/SunDried-Tomatoes-Diced-In-Oil-Jar-Kanafar-scaled.jpg",
-      "price": "6.50",
-      "file": "kanafar-sdt-diced-in-oil-original-270g-jar-kanafar.jpg"
+      "id": "sundried-tomatoes-diced-in-oil-jar",
+      "name": "SunDried Tomatoes Diced In Oil (Jar)",
+      "collection": "Sun-dried tomatoes",
+      "audience": "Discover",
+      "family": "",
+      "description": "SunDried Tomatoes Diced In Oil (Jar), from Kanafar. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 6.5,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/kanafar-sdt-diced-in-oil-original-270g-jar-kanafar.jpg"
+      ],
+      "source": "https://madebynaturelb.com/shop/kanafar-sdt-diced-in-oil-original-270g-jar-kanafar/"
     },
     {
-      "title": "Tapenade Capers (Jar) \u2013 Kanafar",
-      "url": "https://madebynaturelb.com/shop/kanafar-sdt-tapenade-with-olivescapers-185g-jar-kanafar/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2025/10/Tapenade-Capers-Jar-Kanafar-scaled.png",
-      "price": "6.50",
-      "file": "kanafar-sdt-tapenade-with-olivescapers-185g-jar-kanafar.png"
+      "id": "tapenade-capers-jar",
+      "name": "Tapenade Capers (Jar)",
+      "collection": "Tapenades",
+      "audience": "Discover",
+      "family": "",
+      "description": "Tapenade Capers (Jar), from Kanafar. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 6.5,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/kanafar-sdt-tapenade-with-olivescapers-185g-jar-kanafar.png"
+      ],
+      "source": "https://madebynaturelb.com/shop/kanafar-sdt-tapenade-with-olivescapers-185g-jar-kanafar/"
     },
     {
-      "title": "Tapenade Chili (Jar) \u2013 Kanafar",
-      "url": "https://madebynaturelb.com/shop/kanafar-sdt-tapenade-with-chili-185g-jar-kanafar/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2025/10/Tapenade-Chili-Jar-Kanafar-scaled.png",
-      "price": "6.50",
-      "file": "kanafar-sdt-tapenade-with-chili-185g-jar-kanafar.png"
+      "id": "tapenade-chili-jar",
+      "name": "Tapenade Chili (Jar)",
+      "collection": "Tapenades",
+      "audience": "Discover",
+      "family": "",
+      "description": "Tapenade Chili (Jar), from Kanafar. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 6.5,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/kanafar-sdt-tapenade-with-chili-185g-jar-kanafar.png"
+      ],
+      "source": "https://madebynaturelb.com/shop/kanafar-sdt-tapenade-with-chili-185g-jar-kanafar/"
     },
     {
-      "title": "Tapenade Original (Jar) \u2013 Kanafar",
-      "url": "https://madebynaturelb.com/shop/kanafar-sdt-tapenade-original-185g-jar-kanafar/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2025/10/Tapenade-Original-Jar-Kanafar-scaled.png",
-      "price": "6.50",
-      "file": "kanafar-sdt-tapenade-original-185g-jar-kanafar.png"
+      "id": "tapenade-original-jar",
+      "name": "Tapenade Original (Jar)",
+      "collection": "Tapenades",
+      "audience": "Discover",
+      "family": "",
+      "description": "Tapenade Original (Jar), from Kanafar. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 6.5,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/kanafar-sdt-tapenade-original-185g-jar-kanafar.png"
+      ],
+      "source": "https://madebynaturelb.com/shop/kanafar-sdt-tapenade-original-185g-jar-kanafar/"
     }
   ],
-  "currency": "USD",
-  "checked": "2026-12-17",
-  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=kanafar"
+  "services": [],
+  "branches": []
 }
