@@ -8,6 +8,6 @@ Products, photos and USD prices come from Kanafar's listings on Made by Nature (
 
 Run locally: `dotnet run --project src/Storefront.csproj`.
 Rebuild the hosting folder: `dotnet publish src/Storefront.csproj -c Release -r win-x64 --self-contained false -o publish`.
-On Windows IIS use `deployment/Install-IIS.ps1 -HostName kanafar.duckdns.org`.
+On Windows IIS use `deployment/Install-IIS.ps1 -HostName kanafarr.duckdns.org`.
 
-Ready to deploy — 17 December 2026. Multi-page version. Live address: https://kanafar.duckdns.org/
+Ready to deploy — 17 December 2026. Multi-page version. Live address: https://kanafarr.duckdns.org/
